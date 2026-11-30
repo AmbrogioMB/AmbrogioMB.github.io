@@ -6,6 +6,7 @@ Conferences and workshops where my work was presented.
 <tr>
 <td class="year">2026</td>
 <td markdown="1">
+* Group seminar of Prof. Bartolomeo Stellato, Department of Operations Research & Financial Engineering, Princeton University, Princeton, NJ, USA<sup>**†**</sup>.
 * [IPCO 2026](https://events.math.unipd.it/ipco2026/), Padova, Italy. [Poster](https://ambrogiomb.github.io/files/presentations/26-ipco-poster.pdf).
 </td>
 </tr>

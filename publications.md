@@ -29,8 +29,8 @@ In: Sellmann, M., Tierney, K. (eds) Learning and Intelligent Optimization. LION 
 arXiv preprint arXiv:2611.10134. Under review at *Advances in Mathematics of Communications*.
 
 Sacilotto, A., **Bernardelli, A. M.**, Gualandi, S. (2026).  
-[Emission-aware operation of residential PV-battery systems: the role of information structure](https://arxiv.org/abs/2606.26648).  
-arXiv preprint arXiv:2606.26648. Under review at *Sustainable Energy, Grids and Networks*.
+[Emissions and electricity costs of residential PV-battery systems under self-consumption and predictive control](https://arxiv.org/abs/2606.26648).  
+arXiv preprint arXiv:2606.26648. Under review at *Sustainable Energy Technologies and Assessments*.
 
 Riccardi, G., **Bernardelli, A. M.**, Gualandi, S. (2026).  
 [Theoretical Perspectives on Jabr-Type Convex Relaxations for AC Optimal Power Flow](http://arxiv.org/abs/2604.00664).  
