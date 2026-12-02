@@ -6,7 +6,6 @@ Conferences and workshops where my work was presented.
 <tr>
 <td class="year">2026</td>
 <td markdown="1">
-* Group seminar of Prof. Bartolomeo Stellato, Department of Operations Research & Financial Engineering, Princeton University, Princeton, NJ, USA<sup>**†**</sup>.
 * [IPCO 2026](https://events.math.unipd.it/ipco2026/), Padova, Italy. [Poster](https://ambrogiomb.github.io/files/presentations/26-ipco-poster.pdf).
 </td>
 </tr>
@@ -75,7 +74,7 @@ Reviewer for *INFORMS Journal on Computing* (2025, 2026), *Journal of Combinator
 ## Visiting periods
 
 **Princeton University**{: .entry-title}  
-From September to December 2026, I am a Visiting Postdoctoral Research Associate in the [Department of Operations Research & Financial Engineering](https://orfe.princeton.edu/) at Princeton University, Princeton, New Jersey, visiting Professor Bartolomeo Stellato's research group.
+From September to November 2026, I was a Visiting Postdoctoral Research Associate in the [Department of Operations Research & Financial Engineering](https://orfe.princeton.edu/) at Princeton University, Princeton, New Jersey, visiting Professor Bartolomeo Stellato's research group. On November 18, 2026, I gave a talk at the group seminar.
 
 **USI**{: .entry-title}  
 I spent six months, from September 2023 to February 2024, at [USI](https://www.usi.ch/it), Lugano, Switzerland, as part of my Ph.D. joint program, working on integrality gap problems with Professor Luca Maria Gambardella.
