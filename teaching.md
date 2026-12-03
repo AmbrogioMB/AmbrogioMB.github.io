@@ -18,13 +18,7 @@ I am open to following students in writing their Bachelor's and Master's Thesis.
 * [*On the exactness of Jabr-like models and distributionally robust stochastic optimal power flow*](https://unitesi.unipv.it/handle/20.500.14239/16564), Gabor Riccardi, Master's Thesis in Mathematics at University of Pavia, co-supervised with Prof. Stefano Gualandi, 2023.
 * *Analisi di architetture per Binarized Neural Networks*, Andrea Panno, Bachelor's Thesis in Bioengineering at University of Pavia, co-supervised with Prof. Stefano Gualandi and Simone Milanesi, 2023.
 
-Some thesis proposals:
-
-* [*Cost Structure for Vertices of the Complete Metric Formulation of the Steiner Tree Problem*](https://ambrogiomb.github.io/files/proposals/thesis-steiner.pdf).
-* [*Coloring Semilattices*](https://ambrogiomb.github.io/files/proposals/thesis-semilattices.pdf).
-* [*Generalizing Conway's Game of Life on Graphs*](https://ambrogiomb.github.io/files/proposals/thesis-gameoflife.pdf).
-* [*Stochastic Optimal Bidding*](https://ambrogiomb.github.io/files/proposals/thesis-bidding.pdf).
-{: .compact}
+If you are interested in a thesis, possible topics are close to my current research: cutting planes and integrality gaps in integer programming, optimization for electricity markets and energy systems, robust and stochastic optimization, and combinatorial optimization problems arising in other fields (for example, phylogenetics). Write me an email and we will define a topic together.
 
 
 
