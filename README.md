@@ -8,6 +8,7 @@ Postdoctoral Fellow in Operations Research and Optimization at the Department of
 
 ## News
 
+* Dec 2026 — New preprint: [*Single Bids and Bid Curves in Sequential Electricity Auctions: A Convex Hull Result*](https://arxiv.org/abs/2612.19783).
 * Nov 2026 — New preprint: [*Cryptanalysis of operad-based cryptography*](https://arxiv.org/abs/2611.10134).
 * Sept 2026 — I joined the Department of Operations Research & Financial Engineering at Princeton University as a Visiting Postdoctoral Research Associate for a three-month period.
 * May 2026 — *The Cloven Traveling Salesman* accepted at *Optimization Letters*.

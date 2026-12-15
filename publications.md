@@ -24,6 +24,10 @@ In: Sellmann, M., Tierney, K. (eds) Learning and Intelligent Optimization. LION 
 
 ## Preprints
 
+**Bernardelli, A. M.**, Gualandi, S. (2026).  
+[Single Bids and Bid Curves in Sequential Electricity Auctions: A Convex Hull Result](https://arxiv.org/abs/2612.19783).  
+arXiv preprint arXiv:2612.19783.
+
 **Bernardelli, A. M.** (2026).  
 [Cryptanalysis of operad-based cryptography](https://arxiv.org/abs/2611.10134).  
 arXiv preprint arXiv:2611.10134. Under review at *Advances in Mathematics of Communications*.
