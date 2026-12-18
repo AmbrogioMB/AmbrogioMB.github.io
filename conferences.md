@@ -67,7 +67,7 @@ I was a co-organizer of [Caffè Beltrami](https://sites.google.com/view/caffebel
 
 ## Reviewing
 
-Reviewer for *INFORMS Journal on Computing* (2025, 2026), *Journal of Combinatorial Optimization* (2024), *Frontiers in Pediatrics* (2026), *Scientific Reports* (2026), *Discover Sustainability* (2026).
+Reviewer for *INFORMS Journal on Computing* (2025, 2026), *Journal of Combinatorial Optimization* (2024), *Frontiers in Pediatrics* (2026), *Scientific Reports* (2026), *Discover Sustainability* (2026), *International Journal of Machine Learning and Cybernetics* (2026).
 
 
 

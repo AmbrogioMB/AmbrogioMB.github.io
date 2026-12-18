@@ -46,6 +46,15 @@ arXiv preprint arXiv:2405.13773. Under review at *Networks*.
 
 
 
+## Work in progress
+
+* Cutting planes for integer programming, with Pasquale Avella.
+* Optimization and machine learning, with Bartolomeo Stellato (Princeton University).
+* Graph colouring and linear relaxations, with Claudio Tomasi.
+* Combinatorial problems on chessboards, with Francesco Pivi and others.
+
+
+
 ## Theses
 
 [Methods for Combinatorial Optimization and Their Applications](https://ambrogiomb.github.io/files/thesis/phd_thesis.pdf).  
